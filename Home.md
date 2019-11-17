@@ -1,1 +1,1 @@
-Gravity Pull
+[Prva nedelja](https://github.com/MATF-RG19/RG99-gravity-pull/wiki/Prva-nedelja)
