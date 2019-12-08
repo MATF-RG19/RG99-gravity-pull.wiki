@@ -1,3 +1,5 @@
 [Prva nedelja](https://github.com/MATF-RG19/RG99-gravity-pull/wiki/Prva-nedelja)
 
 [Druga nedelja](https://github.com/MATF-RG19/RG99-gravity-pull/wiki/Druga-nedelja)
+
+[Treca nedelja](https://github.com/MATF-RG19/RG99-gravity-pull/wiki/Treca-nedelja)
