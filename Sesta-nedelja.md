@@ -11,4 +11,4 @@ Ove nedelje sam postavio vatrenu teksturu na gornji deo arene(Slika 1.), ubacio 
 
 
 ### Plan za sledecu nedelju:
-Plana za sledecu nedelju nema posto sam sve odradio sto sam planirao i sve radi kako bi trebalo. Eventualno neki bug-fix ako bude nepohodno sto se tice same igre, a sto se tice koda u toku sledece nedelje cu ga lepo prokomentaristai posto to nedostaje kodu.
+Plana za sledecu nedelju nema posto sam sve odradio sto sam planirao i sve radi kako bi trebalo. Eventualno neki bug-fix ako bude nepohodno sto se tice samih karakteristika igre, a   kod cu u toku sledece nedelje da izkomentarisem posto to trenutno fali u projektu.
